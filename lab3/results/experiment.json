@@ -1,0 +1,11 @@
+{
+  "feasible_portfolios": 14756,
+  "exact_front_points": 218,
+  "typical_seed": 10,
+  "normalization_scale": [
+    313,
+    164,
+    43
+  ],
+  "budget": 4104
+}

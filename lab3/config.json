@@ -1,0 +1,13 @@
+{
+  "data_seed": 50703,
+  "min_projects": 3,
+  "max_projects": 6,
+  "nsga_population": 72,
+  "nsga_generations": 56,
+  "weighted_population": 24,
+  "weighted_generations": 18,
+  "crossover_probability": 0.9,
+  "mutation_probability": 0.0625,
+  "weights": [[1, 0, 0], [0, 1, 0], [0, 0, 1], [0.6, 0.2, 0.2], [0.2, 0.6, 0.2], [0.2, 0.2, 0.6], [0.45, 0.45, 0.1], [0.45, 0.1, 0.45], [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]],
+  "seeds": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+}
