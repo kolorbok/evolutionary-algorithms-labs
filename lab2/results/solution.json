@@ -1,0 +1,27 @@
+{
+  "exact_value": 1081,
+  "exact_ids": [
+    3,
+    8,
+    11,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    21,
+    27,
+    28,
+    29,
+    30,
+    33
+  ],
+  "best_method": "penalty_one_point",
+  "best_seed": 1,
+  "best_totals": [
+    168,
+    199,
+    1081
+  ]
+}
