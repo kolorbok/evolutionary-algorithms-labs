@@ -1,0 +1,39 @@
+{
+  "parameters": {
+    "dimension": 6,
+    "low": -100.0,
+    "high": 100.0,
+    "population": 80,
+    "generations": 300,
+    "tournament": 3,
+    "crossover": 0.9,
+    "mutation": 0.16666666666666666,
+    "sigma": 5.0,
+    "sigma_min": 1e-06,
+    "sigma_max": 20.0,
+    "success_target": 0.2,
+    "adaptation_rate": 0.8
+  },
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ]
+}
