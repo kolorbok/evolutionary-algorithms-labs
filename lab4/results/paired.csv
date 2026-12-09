@@ -1,0 +1,4 @@
+instance,ma_wins,ties,ga_wins,median_ma_improvement_pct
+uniform_24,16,1,13,0.05221323556863099
+clusters_40,16,0,14,3.11807282652556
+ring_64,14,0,16,-0.38447179327342446

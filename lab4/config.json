@@ -1,0 +1,15 @@
+{
+  "population": 48,
+  "elite": 4,
+  "tournament": 3,
+  "crossover_probability": 0.9,
+  "mutation_probability": 0.25,
+  "memetic_generations": 20,
+  "local_passes": 2,
+  "instances": [
+    {"name": "uniform_24", "size": 24, "geometry": "uniform", "seed": 507041},
+    {"name": "clusters_40", "size": 40, "geometry": "clusters", "seed": 507042},
+    {"name": "ring_64", "size": 64, "geometry": "ring", "seed": 507043}
+  ],
+  "seeds": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+}
